@@ -1,1 +1,6 @@
 Flask
+opentelemetry-distro
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+opentelemetry-instrumentation-flask
+python-dotenv

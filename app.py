@@ -1,7 +1,12 @@
 from flask import Flask, Response
+from opentelemetry.instrumentation.flask import FlaskInstrumentor
 
+from telemetry import setup_telemetry
+
+setup_telemetry()
 
 app = Flask(__name__)
+FlaskInstrumentor().instrument_app(app)
 
 
 @app.get("/")
